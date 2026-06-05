@@ -1,0 +1,7 @@
+{
+    "success_rate": 100.0,
+    "repair_rate": 15,
+    "validation_failures": 0,
+    "runtime_failures": 0,
+    "average_latency_ms": 0.21
+}

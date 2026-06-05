@@ -1,0 +1,26 @@
+{
+  "real_world": [
+    "Build a CRM with contacts and payments",
+    "Build an ecommerce platform",
+    "Build a hospital management system",
+    "Build a learning management system",
+    "Build an inventory management system",
+    "Build a hotel booking platform",
+    "Build a job portal",
+    "Build a social media app",
+    "Build a logistics platform",
+    "Build a school management system"
+  ],
+  "edge_cases": [
+    "hi",
+    "test",
+    "crm",
+    "build something",
+    "offline cloud no database",
+    "fully offline realtime cloud synchronized app with no database",
+    "",
+    "hello",
+    "make app",
+    "random system"
+  ]
+}
